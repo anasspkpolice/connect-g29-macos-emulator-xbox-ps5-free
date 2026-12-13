@@ -1,0 +1,48 @@
+TARIQ — ton téléphone devient le tableau de bord et l'autoradio de tes jeux de conduite sur Mac
+================================================================================================
+
+Contenu
+-------
+• Tariq Dash  : compteurs du jeu en direct sur le téléphone (vitesse, régime, rapport,
+                clignotants…), analyse de ta conduite, contrôle de Spotify.
+• Tariq Radio : autoradio sur le téléphone (radios en direct, Spotify, navigation).
+
+Configuration requise
+---------------------
+• Un Mac avec macOS 14 (Sonoma) ou plus récent, Apple Silicon ou Intel.
+• Un téléphone (iPhone ou Android) sur le même Wi-Fi que le Mac.
+
+Installation
+------------
+1. Glisse « Tariq Dash.app » et « Tariq Radio.app » dans le dossier Applications.
+2. Premier lancement : l'app n'est pas signée par un développeur Apple, macOS la bloque une fois.
+   → Ouvre Réglages Système › Confidentialité et sécurité, descends en bas,
+     clique « Ouvrir quand même » à côté de Tariq Dash (puis pareil pour Tariq Radio).
+3. Tariq Dash demande l'autorisation « Enregistrement de l'écran » : elle lui sert à lire
+   le tableau de bord du jeu. Tout reste sur ton Mac, rien n'est envoyé sur Internet.
+4. Une icône apparaît dans la barre de menus. Choisis « Afficher le QR code… »
+   et scanne-le avec l'appareil photo du téléphone.
+
+Mettre l'app sur l'écran d'accueil du téléphone
+-----------------------------------------------
+• iPhone : dans Safari, bouton Partager › « Sur l'écran d'accueil ».
+• Android : dans Chrome, menu ⋮ › « Ajouter à l'écran d'accueil ».
+Elle s'ouvre ensuite en plein écran, comme une vraie app.
+
+Ports utilisés
+--------------
+Tariq Dash : 8777   ·   Tariq Radio : 8778   (réseau local uniquement)
+
+Bon à savoir
+------------
+• La navigation utilise OpenStreetMap (© les contributeurs d'OpenStreetMap) et des services
+  publics gratuits : une connexion Internet est nécessaire.
+• Le GPS interne au jeu n'est pas inclus (les données de carte appartiennent à l'éditeur du jeu).
+• Tariq n'est affilié à aucun fabricant de volant ni éditeur de jeu.
+
+Soutenir le projet
+------------------
+Tariq est gratuit. S'il te plaît, tu peux soutenir son développement par PayPal
+depuis la page de téléchargement. Merci !
+
+© 2026 Tariq. Tous droits réservés. Utilisation personnelle gratuite ; revente interdite.
