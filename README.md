@@ -35,7 +35,7 @@ Tous les détails sont dans `LISEZ-MOI.txt`.
 
 ## ❤️ Soutenir
 Tariq est gratuit. Si tu l'aimes, tu peux soutenir son développement par PayPal :
-**[COLLE ICI TON LIEN PAYPAL]**
+**https://www.paypal.com/ncp/payment/Z8KZSSWSGPFAU**
 
 ---
 
