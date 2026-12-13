@@ -1,4 +1,4 @@
-# Tariq
+# Connect G29 for macOS – emulator Xbox and PS5 – free
 
 **Ton téléphone devient le tableau de bord et l'autoradio de tes jeux de conduite sur Mac.**
 
@@ -39,6 +39,6 @@ Tariq est gratuit. Si tu l'aimes, tu peux soutenir son développement par PayPal
 
 ---
 
-Tariq n'est affilié à aucun fabricant de volant ni éditeur de jeu.
+Connect G29 n'est affilié ni à Logitech, ni à Microsoft (Xbox), ni à Sony (PlayStation), ni à aucun éditeur de jeu. G29, Xbox et PS5 sont des marques de leurs propriétaires.
 Cartes : © les contributeurs d'[OpenStreetMap](https://www.openstreetmap.org/copyright).
 © 2026 Tariq — tous droits réservés. Utilisation personnelle gratuite ; revente interdite.
